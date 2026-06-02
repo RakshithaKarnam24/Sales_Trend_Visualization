@@ -1,0 +1,25 @@
+Order Date,Product,Region,Sales
+2024-01-05,Laptop,East,50000
+2024-01-10,Mobile,West,30000
+2024-02-03,Laptop,North,55000
+2024-02-15,Tablet,South,25000
+2024-03-07,Laptop,East,60000
+2024-03-18,Mobile,West,35000
+2024-04-02,Tablet,South,28000
+2024-04-20,Laptop,North,65000
+2024-05-05,Mobile,East,40000
+2024-05-15,Laptop,West,70000
+2024-06-01,Tablet,North,30000
+2024-06-12,Laptop,South,75000
+2024-07-08,Mobile,East,45000
+2024-07-18,Laptop,West,80000
+2024-08-03,Tablet,North,35000
+2024-08-22,Laptop,South,85000
+2024-09-05,Mobile,East,50000
+2024-09-16,Laptop,West,90000
+2024-10-07,Tablet,North,40000
+2024-10-20,Laptop,South,95000
+2024-11-10,Mobile,East,55000
+2024-11-21,Laptop,West,100000
+2024-12-05,Tablet,North,45000
+2024-12-15,Laptop,South,105000
