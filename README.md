@@ -23,6 +23,8 @@ This project analyzes sales data using Python and visualizes monthly sales trend
 
 The project generates a monthly sales trend chart and saves it as an image.
 
+#INTERN ID:CITS1644
+
 ## Files
 
 * sales_analysis.py
